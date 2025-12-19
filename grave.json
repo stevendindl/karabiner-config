@@ -1,0 +1,13 @@
+{
+    "description": "VS Code terminal (cmd+` == ctrl+`)",
+    "manipulators": [
+        {
+            "from": {
+                "key_code": "grave_accent_and_tilde",
+                "modifiers": { "mandatory": ["left_command"] }
+            },
+            "to": [{ "key_code": "grave_accent_and_tilde", "modifiers": ["left_control"] }],
+            "type": "basic"
+        }
+    ]
+}

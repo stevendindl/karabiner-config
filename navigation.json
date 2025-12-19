@@ -1,0 +1,121 @@
+{
+    "description": "HYPER navigation with vim-like keybindings (w/a/s/d & h/j/k/l == arrow keys; e == right shift; q == left shift; ; == right command)",
+    "manipulators": [
+        {
+            "description": "HYPER navigation k == up",
+            "from": {
+                "key_code": "k",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "up_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation h == left",
+            "from": {
+                "key_code": "h",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "left_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation j == down",
+            "from": {
+                "key_code": "j",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "down_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation l == right",
+            "from": {
+                "key_code": "l",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "right_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation ; == right command",
+            "from": {
+                "key_code": "semicolon",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [
+                {
+                    "key_code": "right_arrow",
+                    "modifiers": ["left_command"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation w == up",
+            "from": {
+                "key_code": "w",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "up_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation a == left",
+            "from": {
+                "key_code": "a",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "left_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation s == down",
+            "from": {
+                "key_code": "s",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "down_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation d == right",
+            "from": {
+                "key_code": "d",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "right_arrow" }],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation e == right shift",
+            "from": {
+                "key_code": "e",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "right_shift" }],
+            "to_if_alone": [
+                {
+                    "key_code": "right_arrow",
+                    "modifiers": ["option"]
+                }
+            ],
+            "type": "basic"
+        },
+        {
+            "description": "HYPER navigation q == left shift",
+            "from": {
+                "key_code": "q",
+                "modifiers": { "mandatory": ["left_shift", "left_command", "left_control", "left_option"] }
+            },
+            "to": [{ "key_code": "left_shift" }],
+            "to_if_alone": [
+                {
+                    "key_code": "left_arrow",
+                    "modifiers": ["option"]
+                }
+            ],
+            "type": "basic"
+        }
+    ]
+}
